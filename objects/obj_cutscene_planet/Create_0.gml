@@ -1,0 +1,11 @@
+randomize();
+drawx = x;
+drawy = y;
+centerx = 0;
+centery = 0;
+amp = 0;
+boomtime = 20;
+boomtimer = boomtime;
+xx = x;
+yy = y;
+depth = 51;

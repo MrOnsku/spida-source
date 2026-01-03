@@ -1,0 +1,1 @@
+creatingenemy = false;
